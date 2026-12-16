@@ -1,18 +1,13 @@
 <div align="center">
-  <img src="./banner.svg" alt="Mahesha Kothuru Narayanaswamy Banner" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://www.maheshakothurunarayanaswamy.com">
-    <img src="https://img.shields.io/badge/Portfolio-maheshakothurunarayanaswamy.com-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://portfolio-theta-ten-h8rbfzn5l5.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Website-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:maheshkn452@gmail.com">
     <img src="https://img.shields.io/badge/Email-maheshkn452%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Computer_Vision_%7C_AI_Agents_%7C_Edge_AI-06B6D4?style=for-the-badge" alt="Focus" />
 </div>
+
 
 ---
 
