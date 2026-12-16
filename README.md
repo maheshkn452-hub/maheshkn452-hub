@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="./banner.svg" alt="Mahesha Kothuru Narayanaswamy — Computer Vision & AI Automation Banner" width="100%" />
+  <img src="./banner.svg?v=2" alt="Mahesha Kothuru Narayanaswamy — Computer Vision & AI Automation Banner" width="100%" />
+
 </div>
 
 <br/>
