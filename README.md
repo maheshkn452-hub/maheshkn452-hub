@@ -13,7 +13,7 @@
   <a href="mailto:maheshkn452@gmail.com">
     <img src="https://img.shields.io/badge/Email-maheshkn452%40gmail.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Internship-Available_Jan_2027-F59E0B?style=for-the-badge&logo=target&logoColor=white&labelColor=0F172A" alt="Internship 2027" />
+  <img src="https://img.shields.io/badge/Internship-Available Feb_2027-F59E0B?style=for-the-badge&logo=target&logoColor=white&labelColor=0F172A" alt="Internship 2027" />
 
   <br/><br/>
 
