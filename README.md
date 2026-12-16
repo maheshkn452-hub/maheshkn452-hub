@@ -1,12 +1,29 @@
 <div align="center">
+
+  <!-- Row 1: Academic Identity & Internship Availability -->
   <a href="https://portfolio-theta-ten-h8rbfzn5l5.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Website-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A" alt="Portfolio" />
   </a>
+  <img src="https://img.shields.io/badge/MSc_AI-KTU_Lithuania-6366F1?style=for-the-badge&logo=academia&logoColor=white&labelColor=0F172A" alt="KTU" />
+  <img src="https://img.shields.io/badge/Erasmus%2B-INSA_Toulouse-EC4899?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0F172A" alt="INSA Toulouse" />
+
+  <br/>
+
+  <!-- Row 2: Contact & Availability Status -->
   <a href="mailto:maheshkn452@gmail.com">
-    <img src="https://img.shields.io/badge/Email-maheshkn452%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-maheshkn452%40gmail.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Computer_Vision_%7C_AI_Agents_%7C_Edge_AI-06B6D4?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Internship-Available_Jan_2027-F59E0B?style=for-the-badge&logo=target&logoColor=white&labelColor=0F172A" alt="Internship 2027" />
+
+  <br/><br/>
+
+  <!-- Animated AI Research Focus Line -->
+  <a href="https://portfolio-theta-ten-h8rbfzn5l5.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=32&lines=MSc+Artificial+Intelligence+Researcher+%26+ML+Engineer;Small-Object+Detection+%E2%80%A2+Domain+Shift+%E2%80%A2+YOLOv8;Autonomous+LLM+Coding+Agents+%26+TinyML+Edge+AI;Open+to+6-Month+AI%2FML+Internships+(Jan+2027)" alt="Typing SVG" />
+  </a>
+
 </div>
+
 
 
 ---
