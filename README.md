@@ -100,7 +100,7 @@ I work in two areas. My master's thesis is in computer vision, and I am currentl
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🤖 AI Automation Engineer Intern</b> • <i>Rosy AI</i><br/><br/>
+      <b>🤖 AI Automation Engineer Intern</b> • <I>MB Rosy AI</i><br/><br/>
       • Designed and deployed automated AI workflows and evaluated AI programming agents in production environments.
     </td>
     <td width="50%" valign="top">
