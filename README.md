@@ -48,7 +48,7 @@ I work in two areas. My master's thesis is in computer vision, and I am currentl
 
 ### 🚀 What I Am Working On
 
-- **Master's thesis — small object detection under domain shift:** Comparing YOLOv5, YOLOv8, and Faster R-CNN on VisDrone and COCO, and testing which data augmentation methods help when test images look different from training images.
+- **Master's thesis - small object detection under domain shift:** Comparing YOLOv5, YOLOv8, and Faster R-CNN on VisDrone and COCO, and testing which data augmentation methods help when test images look different from training images.
 - **SRI, autonomous email assistant:** A Python agent using the Gmail API and Gemini that reads my inbox, understands what each message asks for, and drafts or sends a reply. It runs all day on a free cloud setup and replies in under 60 seconds.
 - **TinyML for predictive maintenance:** A small anomaly detection model for industrial electric actuators at INSA Toulouse with ACTIA, using current, voltage, and vibration signals. Testing INT8 quantization so it can run on a microcontroller.
 - **AI programming agents:** Compared coding models on the MBPP benchmark. DeepSeek Coder reached 100% Pass@1 and Qwen2.5 Coder reached 80%, but Qwen2.5 Coder ran about 16 times faster.
