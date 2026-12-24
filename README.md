@@ -36,7 +36,7 @@
 
 ---
 
-### 🎬 Synopsis (About Me)
+### About Me
 
 MSc Artificial Intelligence student at Kaunas University of Technology, Lithuania. Currently on Erasmus exchange at INSA Toulouse, France, until 31 January 2027.
 
@@ -55,7 +55,7 @@ I work in two areas. My master's thesis is in computer vision, and I am currentl
 
 ---
 
-### 🎓 Season Arcs (Academic Profile)
+### 🎓 Education
 
 <table>
   <tr>
@@ -123,22 +123,22 @@ I work in two areas. My master's thesis is in computer vision, and I am currentl
 
 ---
 
-### 🍿 Featured Episodes (Projects)
+### 🍿 Projects
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://github.com/maheshkn452-hub/small-object-detection-domain-shift"><b>🎬 EP 01: small-object-detection-domain-shift</b></a><br/><br/>
+      <a href="https://github.com/maheshkn452-hub/small-object-detection-domain-shift"><b>  01: small-object-detection-domain-shift</b></a><br/><br/>
       Master's thesis proposing Small Object Aware Augmentation (SAA) and adaptive scaling for YOLOv8n across cross-domain visual shifts.<br/><br/>
       <code>PyTorch</code> <code>YOLOv8</code> <code>Computer Vision</code>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://github.com/maheshkn452-hub/effectiveness-of-ai-programming-agents"><b>🎬 EP 02: effectiveness-of-ai-programming-agents</b></a><br/><br/>
+      <a href="https://github.com/maheshkn452-hub/effectiveness-of-ai-programming-agents"><b>  02: effectiveness-of-ai-programming-agents</b></a><br/><br/>
       Applied project benchmarking multi-turn self-debugging coding agents against single-pass LLMs (Qwen2.5-Coder, DeepSeek-Coder) on MBPP.<br/><br/>
       <code>LLM Agents</code> <code>Python</code> <code>Benchmarking</code>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://github.com/maheshkn452-hub/tinyml-predictive-maintenance"><b>🎬 EP 03: tinyml-predictive-maintenance</b></a><br/><br/>
+      <a href="https://github.com/maheshkn452-hub/tinyml-predictive-maintenance"><b> 03: tinyml-predictive-maintenance</b></a><br/><br/>
       Lightweight Edge AI anomaly detection pipeline using quantization and structured pruning for industrial predictive maintenance.<br/><br/>
       <code>TinyML</code> <code>Quantization</code> <code>Edge AI</code>
     </td>
@@ -147,7 +147,7 @@ I work in two areas. My master's thesis is in computer vision, and I am currentl
 
 ---
 
-### 📊 Viewer Metrics (GitHub Analytics)
+### 📊 GitHub Activity
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=maheshkn452-hub&show_icons=true&hide_border=true&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF" alt="GitHub Stats" />
