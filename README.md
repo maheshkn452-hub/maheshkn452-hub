@@ -40,7 +40,7 @@
 
 MSc Artificial Intelligence student at Kaunas University of Technology, Lithuania. Currently on Erasmus exchange at INSA Toulouse, France, until 31 January 2027.
 
-I work in two areas. My master's thesis is in computer vision, and I am currently an AI Automation Engineer Intern at Rosy AI.
+I work in two areas. My master's thesis is in computer vision, and I am currently an AI Automation Engineer Intern at MB Rosy AI.
 
 **Looking for:** a computer vision or AI automation internship in Europe for six months from February 2027, through the Erasmus traineeship programme at KTU. I graduate in June 2027 and would like to continue full time if the company offers it. I am also open to Junior AI Engineer roles starting in summer 2027.
 
