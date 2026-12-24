@@ -137,7 +137,9 @@ Looking for: a computer vision or AI automation internship in Europe for six mon
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=maheshkn452-hub&show_icons=true&hide_border=true&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshkn452-hub&layout=compact&hide_border=true&bg_color=141414&title_color=E50914&text_color=FFFFFF" alt="Top Languages" />
-  Contact
+
+  
+Contact
 Email: maheshkn452@gmail.com
 LinkedIn: https://www.linkedin.com/in/mahesha-kothuru-narayanaswamy
 Portfolio: https://portfolio-theta-ten-h8rbfzn5l5.vercel.app
