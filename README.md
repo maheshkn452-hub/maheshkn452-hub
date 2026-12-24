@@ -1,6 +1,5 @@
 <div align="center">
   <img src="./banner.svg?v=2" alt="Mahesha Kothuru Narayanaswamy — Computer Vision & AI Automation Banner" width="100%" />
-
 </div>
 
 <br/>
@@ -40,9 +39,19 @@
 ### 🎬 Synopsis (About Me)
 
 MSc Artificial Intelligence student at Kaunas University of Technology, Lithuania. Currently on Erasmus exchange at INSA Toulouse, France, until 31 January 2027.
-I work in two areas. My master's thesis is in computer vision, and I am currently an AI Automation Engineer Intern at Rosy AI.
-Looking for: a computer vision or AI automation internship in Europe for six months from February 2027, through the Erasmus traineeship programme at KTU. I graduate in June 2027 and would like to continue full time if the company offers it. I am also open to Junior AI Engineer roles starting in summer 2027.
 
+I work in two areas. My master's thesis is in computer vision, and I am currently an AI Automation Engineer Intern at Rosy AI.
+
+**Looking for:** a computer vision or AI automation internship in Europe for six months from February 2027, through the Erasmus traineeship programme at KTU. I graduate in June 2027 and would like to continue full time if the company offers it. I am also open to Junior AI Engineer roles starting in summer 2027.
+
+---
+
+### 🚀 What I Am Working On
+
+- **Master's thesis — small object detection under domain shift:** Comparing YOLOv5, YOLOv8, and Faster R-CNN on VisDrone and COCO, and testing which data augmentation methods help when test images look different from training images.
+- **SRI, autonomous email assistant:** A Python agent using the Gmail API and Gemini that reads my inbox, understands what each message asks for, and drafts or sends a reply. It runs all day on a free cloud setup and replies in under 60 seconds.
+- **TinyML for predictive maintenance:** A small anomaly detection model for industrial electric actuators at INSA Toulouse with ACTIA, using current, voltage, and vibration signals. Testing INT8 quantization so it can run on a microcontroller.
+- **AI programming agents:** Compared coding models on the MBPP benchmark. DeepSeek Coder reached 100% Pass@1 and Qwen2.5 Coder reached 80%, but Qwen2.5 Coder ran about 16 times faster.
 
 ---
 
@@ -80,12 +89,18 @@ Looking for: a computer vision or AI automation internship in Europe for six mon
 
 ---
 
+### 📄 Publication
+
+- **Crop Yield Prediction using Machine Learning Algorithms**, *IJRAR*, Vol. 11, Issue 2, May 2024.
+
+---
+
 ### 💼 Industry Experience
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🤖 AI Automation Engineer Intern</b> • <i>Rosy AI</i><br/><br/>
+      <b>🤖 AI Automation Engineer</b> • <i>Rosy AI</i><br/><br/>
       • Designed and deployed automated AI workflows and evaluated AI programming agents in production environments.
     </td>
     <td width="50%" valign="top">
@@ -130,20 +145,6 @@ Looking for: a computer vision or AI automation internship in Europe for six mon
   </tr>
 </table>
 
-
-Publication
-Crop Yield Prediction using Machine Learning Algorithms, IJRAR, Vol. 11, Issue 2, May 2024.
-
-
-
-
-Contact
-Email: maheshkn452@gmail.com
-LinkedIn: https://www.linkedin.com/in/mahesha-kothuru-narayanaswamy
-Portfolio: https://portfolio-theta-ten-h8rbfzn5l5.vercel.app
-Indian citizen with a Lithuanian residence permit valid to December 2027. Open to relocate within Europe with visa support.
-  
-
 ---
 
 ### 📊 Viewer Metrics (GitHub Analytics)
@@ -151,6 +152,14 @@ Indian citizen with a Lithuanian residence permit valid to December 2027. Open t
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=maheshkn452-hub&show_icons=true&hide_border=true&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshkn452-hub&layout=compact&hide_border=true&bg_color=141414&title_color=E50914&text_color=FFFFFF" alt="Top Languages" />
+</div>
 
+---
 
+### 📬 Contact
 
+- **Email:** [maheshkn452@gmail.com](mailto:maheshkn452@gmail.com)
+- **LinkedIn:** [linkedin.com/in/mahesha-kothuru-narayanaswamy](https://www.linkedin.com/in/mahesha-kothuru-narayanaswamy)
+- **Portfolio:** [portfolio-theta-ten-h8rbfzn5l5.vercel.app](https://portfolio-theta-ten-h8rbfzn5l5.vercel.app)
+
+*Indian citizen with a Lithuanian residence permit valid to December 2027. Open to relocate within Europe with visa support.*
