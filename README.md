@@ -86,7 +86,7 @@ I am a **Master's student in Artificial Intelligence in Computer Science** at **
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🤖 AI Automation Engineer</b> • <i>Rosy AI</i><br/><br/>
+      <b>🤖 AI Automation Engineer Intern</b> • <i>Rosy AI</i><br/><br/>
       • Designed and deployed automated AI workflows and evaluated AI programming agents in production environments.
     </td>
     <td width="50%" valign="top">
