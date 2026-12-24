@@ -39,11 +39,10 @@
 
 ### 🎬 Synopsis (About Me)
 
-I am a **Master's student in Artificial Intelligence in Computer Science** at **Kaunas University of Technology (KTU)** currently completing an **Erasmus+ exchange semester at the National Institute of Applied Sciences of Toulouse (INSA), Toulouse, France** in the **Department of Electrical and Computer Science**, backed by prior industry experience as an **AI Automation Engineer** and **Testing Engineer**.
+MSc Artificial Intelligence student at Kaunas University of Technology, Lithuania. Currently on Erasmus exchange at INSA Toulouse, France, until 31 January 2027.
+I work in two areas. My master's thesis is in computer vision, and I am currently an AI Automation Engineer Intern at Rosy AI.
+Looking for: a computer vision or AI automation internship in Europe for six months from February 2027, through the Erasmus traineeship programme at KTU. I graduate in June 2027 and would like to continue full time if the company offers it. I am also open to Junior AI Engineer roles starting in summer 2027.
 
-- 🎯 **Core Focus:** Small object detection under domain shift (`YOLOv8`), TinyML model compression (quantization and pruning), and autonomous multi-turn LLM coding agents.
-- 🤖 **Production AI Agent:** Built and deployed **SRI**, an automated Gmail AI email assistant powered by Python and Gemini models.
-- 🚀 **Next Season (Feb 2027):** Seeking a **6-month European internship** in **AI/ML Engineering, Computer Vision, AI Agents, or Cloud Infrastructure** starting **February 2027**.
 
 ---
 
